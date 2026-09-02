@@ -1,0 +1,29 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# IDE and macOS
+.idea/
+.vscode/
+.DS_Store
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Personal accounting data and generated backups
+expense.csv
+income.csv
+deleted_records.csv
+expense_backup_before_delete.csv
+backups/
+smart_category_map.json
+
+# Generated exports
+*.xlsx
+*.xls
+
